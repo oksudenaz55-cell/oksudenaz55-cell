@@ -1,16 +1,23 @@
-## Hi there 👋
+### Merhaba, ben Sudenaz 👋
 
-<!--
-**oksudenaz55-cell/oksudenaz55-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bilgisayar/Yazılım Mühendisliği 2. sınıf öğrencisiyim. Arka yüz (Backend) geliştirme, katmanlı/MVC mimarileri, RESTful API tasarımı ve veritabanı sistemleri üzerine kendimi geliştiriyorum.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Kullandığım Teknolojiler ve Araçlar
+
+* **Programlama Dilleri:** Python, Java, SQL
+* **Framework & Mimari:** Django, MVC Mimarisi
+* **Veritabanı & Araçlar:** PostgreSQL / SQLite, Git, GitHub, VS Code, IntelliJ IDEA
+
+---
+
+### 🎯 Odaklandığım Alanlar
+* Ölçeklenebilir ve temiz kod (Clean Code) prensiplerine uygun backend sistemleri geliştirmek
+* Nesne Yönelimli Programlama (OOP) ve tasarım desenlerini projelere uygulamak
+* İlişkisel veritabanı modelleme ve veri yönetimi
+
+---
+
+### 📫 Bana Ulaşın
+* **E-posta:** oksudenaz55@gmail.com
